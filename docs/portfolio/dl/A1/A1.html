@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>SIT744 Assignment 1: Backpropagation as Reverse Composition of Jacobians – DWS</title>
+<title>Backpropagation as Reverse Composition of Jacobians – DWS</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -670,7 +670,7 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../deep_learning.html">Deep Learning</a></li><li class="breadcrumb-item"><a href="../../../portfolio/dl/A1/A1.html">Backpropagation as Reverse Composition of Jacobians</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">SIT744 Assignment 1: Backpropagation as Reverse Composition of Jacobians</h1>
+<h1 class="title">Backpropagation as Reverse Composition of Jacobians</h1>
 </div>
 
 
@@ -730,7 +730,7 @@ L = \frac{1}{N}\delta\cdot\delta
 </section>
 <section id="task-2.1b---implementation" class="level3">
 <h3 class="anchored" data-anchor-id="task-2.1b---implementation">Task 2.1b - Implementation</h3>
-<div id="cell-6" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373800,&quot;user_tz&quot;:-660,&quot;elapsed&quot;:26,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;}}}" data-execution_count="1">
+<div id="cell-6" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;elapsed&quot;:26,&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373800,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;},&quot;user_tz&quot;:-660}}" data-execution_count="1">
 <div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> compute_dL_dyhat(y_hat, y):</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Computes the partial derivative of the loss L with respect to y_hat</span></span>
@@ -742,7 +742,7 @@ L = \frac{1}{N}\delta\cdot\delta
 <span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Calculate and return the derivative</span></span>
 <span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> (<span class="fl">2.0</span> <span class="op">/</span> N) <span class="op">*</span> (y_hat <span class="op">-</span> y)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
-<div id="cell-7" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373851,&quot;user_tz&quot;:-660,&quot;elapsed&quot;:49,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;}}}" data-outputid="4b1b36e2-4b4d-4f97-fd02-9cdcaaf005fb" data-execution_count="2">
+<div id="cell-7" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;elapsed&quot;:49,&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373851,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;},&quot;user_tz&quot;:-660}}" data-outputid="4b1b36e2-4b4d-4f97-fd02-9cdcaaf005fb" data-execution_count="2">
 <div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Automated Checks: Task 2.1b</span></span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -862,7 +862,7 @@ H \in \mathbb{R}^{N \times h}, v \in \mathbb{R}^{h}, c \in \mathbb{R}, \hat{y}\i
 </section>
 <section id="task-2.2b---implementation" class="level3">
 <h3 class="anchored" data-anchor-id="task-2.2b---implementation">Task 2.2b - Implementation</h3>
-<div id="cell-11" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373853,&quot;user_tz&quot;:-660,&quot;elapsed&quot;:1,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;}}}" data-execution_count="3">
+<div id="cell-11" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;elapsed&quot;:1,&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373853,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;},&quot;user_tz&quot;:-660}}" data-execution_count="3">
 <div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> backward_output_affine(dL_dyhat, H, v):</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Computes the gradients for the affine transformation in the backward pass.</span></span>
@@ -876,7 +876,7 @@ H \in \mathbb{R}^{N \times h}, v \in \mathbb{R}^{h}, c \in \mathbb{R}, \hat{y}\i
 <span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>    dL_dc <span class="op">=</span> np.<span class="bu">sum</span>(dL_dyhat)</span>
 <span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> dL_dH, dL_dv, dL_dc</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
-<div id="cell-12" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373859,&quot;user_tz&quot;:-660,&quot;elapsed&quot;:5,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;}}}" data-outputid="195d02f8-8d20-46e5-c951-cd5c2ae38091" data-execution_count="4">
+<div id="cell-12" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;elapsed&quot;:5,&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373859,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;},&quot;user_tz&quot;:-660}}" data-outputid="195d02f8-8d20-46e5-c951-cd5c2ae38091" data-execution_count="4">
 <div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Automated Checks: Task 2.2b</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -1017,7 +1017,7 @@ H \in \mathbb{R}^{N \times h}, Z \in \mathbb{R}^{N \times h}
 </section>
 <section id="task-2.3b---implementation" class="level3">
 <h3 class="anchored" data-anchor-id="task-2.3b---implementation">Task 2.3b - Implementation</h3>
-<div id="cell-16" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373862,&quot;user_tz&quot;:-660,&quot;elapsed&quot;:2,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;}}}" data-execution_count="5">
+<div id="cell-16" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;elapsed&quot;:2,&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373862,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;},&quot;user_tz&quot;:-660}}" data-execution_count="5">
 <div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> backward_activation_relu(dL_dH, Z):</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Computes the gradients for the ReLU derived in Task 2.3a.</span></span>
@@ -1026,7 +1026,7 @@ H \in \mathbb{R}^{N \times h}, Z \in \mathbb{R}^{N \times h}
 <span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>    dL_dZ <span class="op">=</span> dL_dH <span class="op">*</span> (Z <span class="op">&gt;</span> <span class="dv">0</span>)</span>
 <span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> dL_dZ</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
-<div id="cell-17" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373883,&quot;user_tz&quot;:-660,&quot;elapsed&quot;:20,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;}}}" data-outputid="595904d2-5129-49e6-9639-e1068e549159" data-execution_count="6">
+<div id="cell-17" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;elapsed&quot;:20,&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373883,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;},&quot;user_tz&quot;:-660}}" data-outputid="595904d2-5129-49e6-9639-e1068e549159" data-execution_count="6">
 <div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Automated Checks: Task 2.3b</span></span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
@@ -1161,7 +1161,7 @@ Z = XW +\mathbf{1}_Nb^{\top}
 </section>
 <section id="task-2.4b---implementation" class="level3">
 <h3 class="anchored" data-anchor-id="task-2.4b---implementation">Task 2.4b - Implementation</h3>
-<div id="cell-21" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373945,&quot;user_tz&quot;:-660,&quot;elapsed&quot;:61,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;}}}" data-execution_count="7">
+<div id="cell-21" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;elapsed&quot;:61,&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373945,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;},&quot;user_tz&quot;:-660}}" data-execution_count="7">
 <div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> backward_input_affine(dL_dZ, X, W):</span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Computes the gradients for the affine transformation in the backward pass</span></span>
@@ -1178,7 +1178,7 @@ Z = XW +\mathbf{1}_Nb^{\top}
 <span id="cb10-14"><a href="#cb10-14" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb10-15"><a href="#cb10-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> dL_dW, dL_db, dL_dX</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
-<div id="cell-22" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373947,&quot;user_tz&quot;:-660,&quot;elapsed&quot;:8,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;}}}" data-outputid="e6471259-c44d-48ed-de3b-44b77a8d9782" data-execution_count="8">
+<div id="cell-22" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;elapsed&quot;:8,&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373947,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;},&quot;user_tz&quot;:-660}}" data-outputid="e6471259-c44d-48ed-de3b-44b77a8d9782" data-execution_count="8">
 <div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Automated Checks: Task 2.4b</span></span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
@@ -1287,7 +1287,7 @@ Z = XW +\mathbf{1}_Nb^{\top}
 </section>
 <section id="task-3.1b---implementation" class="level3">
 <h3 class="anchored" data-anchor-id="task-3.1b---implementation">Task 3.1b - Implementation</h3>
-<div id="cell-26" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373948,&quot;user_tz&quot;:-660,&quot;elapsed&quot;:4,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;}}}" data-execution_count="9">
+<div id="cell-26" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;elapsed&quot;:4,&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373948,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;},&quot;user_tz&quot;:-660}}" data-execution_count="9">
 <div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> full_forward_backward(X, y, W, b, v, c):</span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Computes forward and backward passes using the functions from</span></span>
@@ -1323,7 +1323,7 @@ Z = XW +\mathbf{1}_Nb^{\top}
 <span id="cb13-33"><a href="#cb13-33" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb13-34"><a href="#cb13-34" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> loss, dL_dW, dL_db, dL_dv, dL_dc</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
-<div id="cell-27" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373968,&quot;user_tz&quot;:-660,&quot;elapsed&quot;:18,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;}}}" data-outputid="ec5363e9-e024-4ff0-cbf4-52488ca73c41" data-execution_count="10">
+<div id="cell-27" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;elapsed&quot;:18,&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373968,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;},&quot;user_tz&quot;:-660}}" data-outputid="ec5363e9-e024-4ff0-cbf4-52488ca73c41" data-execution_count="10">
 <div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Automated Checks: Task 3.1b</span></span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -1411,7 +1411,7 @@ Z = XW +\mathbf{1}_Nb^{\top}
 </section>
 <section id="task-4.1b---implementation" class="level3">
 <h3 class="anchored" data-anchor-id="task-4.1b---implementation">Task 4.1b - Implementation</h3>
-<div id="cell-31" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373970,&quot;user_tz&quot;:-660,&quot;elapsed&quot;:1,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;}}}" data-execution_count="11">
+<div id="cell-31" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;elapsed&quot;:1,&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373970,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;},&quot;user_tz&quot;:-660}}" data-execution_count="11">
 <div class="sourceCode cell-code" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> gradient_check(X, y, W, b, v, c, param_name):</span>
 <span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
 <span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Checks the analytical graident for any of the parameters</span></span>
@@ -1475,7 +1475,7 @@ Z = XW +\mathbf{1}_Nb^{\top}
 <span id="cb16-61"><a href="#cb16-61" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb16-62"><a href="#cb16-62" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> rel_error</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
-<div id="cell-32" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373991,&quot;user_tz&quot;:-660,&quot;elapsed&quot;:19,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;}}}" data-outputid="7351eea9-cef9-47bb-d31c-f1a4517d3904" data-execution_count="12">
+<div id="cell-32" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;elapsed&quot;:19,&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1773444373991,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;},&quot;user_tz&quot;:-660}}" data-outputid="7351eea9-cef9-47bb-d31c-f1a4517d3904" data-execution_count="12">
 <div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Automated Checks: Task 4.1b</span></span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>np.random.seed(<span class="dv">42</span>)</span>

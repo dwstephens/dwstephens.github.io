@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>SIT744 Assignment 2: Regularisation, Capacity and Generalisation – DWS</title>
+<title>Regularisation, Capacity and Generalisation – DWS</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -673,7 +673,7 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../deep_learning.html">Deep Learning</a></li><li class="breadcrumb-item"><a href="../../../portfolio/dl/A2/A2.html">Regularisation, Capacity, and Generalisation</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">SIT744 Assignment 2: Regularisation, Capacity and Generalisation</h1>
+<h1 class="title">Regularisation, Capacity and Generalisation</h1>
 </div>
 
 
@@ -723,7 +723,7 @@ window.Quarto = {
 </section>
 <section id="helper-functions" class="level1">
 <h1>Helper functions</h1>
-<div id="cell-5" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1775517652137,&quot;user_tz&quot;:-600,&quot;elapsed&quot;:45,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;}}}" data-execution_count="2">
+<div id="cell-5" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;elapsed&quot;:45,&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1775517652137,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;},&quot;user_tz&quot;:-600}}" data-execution_count="2">
 <div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> to_loader(X, y, batch_size<span class="op">=</span><span class="dv">64</span>, shuffle<span class="op">=</span><span class="va">True</span>):</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Converts NumPy arrays X and y into PyTorch DataLoader objects.</span></span>
@@ -1152,7 +1152,7 @@ Test shape:  (86, 30) (86,)</code></pre>
 </section>
 <section id="baseline-architecture" class="level2">
 <h2 class="anchored" data-anchor-id="baseline-architecture">Baseline architecture</h2>
-<div id="cell-14" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1775517652406,&quot;user_tz&quot;:-600,&quot;elapsed&quot;:2,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;}}}" data-execution_count="7">
+<div id="cell-14" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;executionInfo&quot;,&quot;value&quot;:{&quot;elapsed&quot;:2,&quot;status&quot;:&quot;ok&quot;,&quot;timestamp&quot;:1775517652406,&quot;user&quot;:{&quot;displayName&quot;:&quot;Darrin Stephens&quot;,&quot;userId&quot;:&quot;04089285811418712799&quot;},&quot;user_tz&quot;:-600}}" data-execution_count="7">
 <div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> SmallBinaryClassifier(nn.Module):</span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="co">    For the breast cancer dataset, which contains 30 input features,</span></span>
