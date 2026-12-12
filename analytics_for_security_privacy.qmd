@@ -1,0 +1,20 @@
+---
+title: "Analytics for Security and Privacy"
+---
+
+These are the works produced for SIT719 Analytics for Security and Privacy unit. This unit focuses on the application of data analytics and Machine Learning (ML) techniques in cybersecurity, particularly for detecting network threats and protecting sensitive information. With the increasing volume of network data and the growing complexity of cyber threats, leveraging data-driven approaches is essential for identifying malicious activities and strengthening network security. Throughout the unit, I learned to:
+
+- Program in Python to process, clean, and analyse large cybersecurity datasets
+- Extract and interpret information from network traffic and packet capture data
+- Simulate network attacks to generate datasets for security analysis
+- Apply supervised machine learning algorithms to detect malicious network activities
+- Implement unsupervised learning techniques to identify anomalies and potential security threats
+- Build and evaluate machine learning models for network intrusion detection
+- Explore adversarial machine learning and its implications for cybersecurity
+- Understand privacy risks associated with large-scale data collection and analytics
+- Apply data anonymisation techniques to protect sensitive information
+- Explore differential privacy techniques for privacy-preserving data analysis
+- Understand federated learning and its role in privacy-preserving machine learning
+- Evaluate the effectiveness of data-driven security solutions in detecting and mitigating cyber threats
+
+The unit also covered ethical, regulatory, and governance considerations in cybersecurity analytics, emphasising responsible data handling, privacy protection, and the development of secure and trustworthy machine learning solutions.

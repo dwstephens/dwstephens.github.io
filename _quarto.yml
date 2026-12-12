@@ -80,6 +80,33 @@ website:
             - portfolio/ml/Task10_1/Task10_1P.qmd
             - portfolio/ml/Task11_1/Task11_1HD.qmd
             - portfolio/ml/Task11_1/Task11_1HDreport.md
+        - section: "Analytics for Security and Privacy"
+          href: analytics_for_security_privacy.qmd
+          contents:
+            - text: "Research Activity Report"
+              href: portfolio/asp/Task4_3/Task4_3D_report.pdf
+              target: _blank
+            - text: "Research Activity"
+              href: portfolio/asp/Task9_2/Task9_2D.ipynb
+            - text: "Research Activity Report"
+              href: portfolio/asp/Task9_2/Task9_2D_report.pdf
+              target: _blank
+            - text: "End-to-end project delivery on cyber-security data analytics"
+              href: portfolio/asp/Task10_2/Task_10_2HD.ipynb
+            - text: "End-to-end project delivery on cyber-security data analytics report"
+              href: portfolio/asp/Task10_2/Task10_2HD_report.pdf
+              target: _blank
+        - section: "Deep Learning"
+          href: deep_learning.qmd
+          contents:
+            - text: "Backpropagation as Reverse Composition of Jacobians"
+              href: portfolio/dl/A1/A1.ipynb
+            - text: "Regularisation, Capacity, and Generalisation"
+              href: portfolio/dl/A2/A2.ipynb
+            - text: "CNN"
+              href: portfolio/dl/A3/A3.ipynb
+            - text: "Language modelling adaption"
+              href: portfolio/dl/A4/A4.ipynb
 format:
   html:
     theme:

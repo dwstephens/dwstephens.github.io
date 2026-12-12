@@ -1,0 +1,20 @@
+---
+title: "Deep Learning"
+---
+
+These are the works produced for SIT744 Deep Learning unit. This unit focuses on the principles and practical applications of deep learning, an advanced area of Artificial Intelligence (AI) and Data Science (DS). With the growing importance of neural networks in solving complex problems, understanding how to design, train, and optimise deep learning models is essential for developing intelligent systems. Throughout the unit, I learned to:
+
+- Understand the fundamental concepts of deep learning and its applications in AI and Data Science
+- Explore computational graphs and the mathematical foundations of neural networks
+- Apply gradient-based learning techniques to train deep learning models
+- Develop neural network models for classification and regression tasks
+- Optimise model performance and improve generalisation
+- Apply convolutional neural networks (CNNs) for computer vision tasks
+- Explore sequence modelling and attention mechanisms for processing sequential data
+- Apply transfer learning techniques to leverage pre-trained models
+- Understand self-supervised learning and representation learning techniques
+- Explore generative models and their applications in AI
+- Design and implement deep learning algorithms for supervised and unsupervised learning
+- Process and analyse structured and unstructured data, including images, videos, and text
+
+The unit also emphasised practical problem-solving, model evaluation, and selecting appropriate deep learning techniques for different applications, strengthening my ability to develop AI-driven solutions.
